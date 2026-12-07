@@ -1,0 +1,2 @@
+ALTER TABLE `notifications` MODIFY COLUMN `type` enum('like','comment','follow','share','creator_approved','creator_rejected') NOT NULL;--> statement-breakpoint
+ALTER TABLE `notifications` ADD `message` varchar(1000);

@@ -1,0 +1,1 @@
+ALTER TABLE `users` MODIFY COLUMN `status` enum('active','suspended','deactivated') NOT NULL DEFAULT 'active';
